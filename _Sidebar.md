@@ -1,6 +1,6 @@
 ## 🏠 Home
 
-> [📦 Inhoud](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Inhoud)
+> [📦 Inhoud](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/wiki/Inhoud)
 
 ## 🌱 Development Lifecycle
 
