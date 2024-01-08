@@ -9,3 +9,7 @@
 > [🔨 Bouwen](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/wiki/Bouwen) <br>
 >[📲 Integreren](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/wiki/Integreren) <br>
 >[🧪 Testen](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/wiki/testen) <br>
+
+## Sprint review
+
+>[👨🏻‍💼 Sprint review](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/wiki/Sprint-review)
