@@ -20,36 +20,9 @@ Datum van oplevering: 25/01/2024 om 14:00 uur bij De Voorhoede.
 De voorhoede organisatie is een digital agency voor webdevelopment. Opgericht in 2012. De voorhoede is geen we-doen-alles-bureau, maar een echte webdevelopment club. Ze bouwen aan projecten die impact maken op de wereld. In het groot of in het klein. Daarbij benutten ze het web optimaal met behulp van de meest innovatieve tools en technieken.
 Ze maken web apps, websites, prototypes, tools en integraties. Ze onderzoeken en adviseren, helpen en sturen. Ze bouwen, testen, evalueren, trainen, coachen, leiden. Ze zaaien kennis, expertise en enthousiasme. En oogsten. Bewondering, vooral.
 
-Missie:
-
-De voorhoede missie is om gebruiksvriendelijke en verantwoorde producten te ontwikkelen voor het web.
-
-Jaarlijks doneren ze minimaal 2% van hun nettowinst aan een goed doel. Dat doen ze door middel van pro bono werk, financiële donaties, donaties in natura en vrijwilligerswerk voor zorgvuldig geselecteerde organisaties. Op die manier dragen ze actief bij aan hun  missie om een positieve verandering te maken in de wereld.
-
-
 2.2. Wat zijn de unique selling points van het bedrijf?
 
 Het unieke selling point van het bedrijf is om beter te zijn in front end web technologie.
-
-2.3.  Zijn er belangrijke mijlpalen en gebeurtenissen?
-
-Belangrijke mijlpalen of gebeurtenissen:
-
-Trees For All:
-
-Ze plant dit jaar bomen voor alle voorhoede klanten en voor de compensatie van de CO2 die de voorhoede produceren.
-
-TechMeUp:
-
-Iedereen toegang tot tech-educatie. De Voorhoede sponsoren de organisatie met uren voor de website.
-
-Plastic soup Surfer:
-
-Merijn Tinga, ook wel bekend als de Plastic Soup Surface, strijdt tegen plasticvervuiling. De voorhoede ondersteunt zijn campagne door hun website.
-
-Hogeschool van Amsterdam:
-
-De voorhoede geeft lessen bij de minor web development voor de studie Communicatie and Multimedia Design. Ze stomen de nieuwe generatie developers klaar voor de toekomst. 
 
 **Opdrachtomschrijving**
 
@@ -57,7 +30,7 @@ De voorhoede geeft lessen bij de minor web development voor de studie Communicat
 
 De Voorhoede wil een website maken om te vieren dat ze al 10 jaar bestaat.
 
-**Aanleiding
+**Aanleiding**
 
 4.1. Waarom gaan we deze opdracht maken?
 De opdracht maken we voor het 10 jaar bestaan van De Voorhoede. Dit willen ze vieren met een overzichtspagina over de afgelopen 10 jaar, waar je hen bij kan feliciteren.
