@@ -1,3 +1,7 @@
+## De Voorhoede
+
+Op 08/01/2024 ben ik langsgegaan bij De Voorhoede. De meeting verliep erg goed. De opdracht was heel erg duidelijk. Ik heb zelfs een Figma design gekregen. Ik mag kleine aanpassing doen, maar ze willen eigenlijk dat het er precies op lijkt. Ze zijn altijd bereikbaar op WhatsApp dus dat is ook erg fijn. We hebben ook een tussentijdse meeting ingepland om te kijken hoe ver ik ben.
+<br>
 ## Briefing/Debriefing 
 
 ### De Voorhoede
