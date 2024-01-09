@@ -13,7 +13,7 @@ Ons contactpersoon is Declan Rek.
 Datum van aanvraag: 08/01/2024.
 Datum van oplevering: 25/01/2024 om 14:00 uur bij De Voorhoede.
 
-**Achtergrondinformatie
+**Achtergrondinformatie**
 
 2.1. Wie is de opdrachtgever?
 
@@ -62,12 +62,12 @@ De Voorhoede wil een website maken om te vieren dat ze al 10 jaar bestaat.
 4.1. Waarom gaan we deze opdracht maken?
 De opdracht maken we voor het 10 jaar bestaan van De Voorhoede. Dit willen ze vieren met een overzichtspagina over de afgelopen 10 jaar, waar je hen bij kan feliciteren.
 
-**Doelstelling
+**Doelstelling**
 
 5.1.  Wat is het einddoel van de opdracht?
 We moeten het gemaakte design in code zetten. Het moet er precies op lijken. We hebben goedkeuring  om zelf kleine aanpassingen te maken als je ergens niet uit komt.
 
-**Oplevering
+**Oplevering**
 
 6.1. Wat gaan we precies opleveren?
 We leveren één pagina op met informatie over De Voorhoede, een tijdlijn van de afgelopen tien jaar en een felicitatie formulier.
@@ -75,7 +75,7 @@ We leveren één pagina op met informatie over De Voorhoede, een tijdlijn van de
 6.2. Is er een huisstijl?
 We werken volgens het Figma design dat wij hebben ontvangen.
 
-**Randvoorwaarden
+**Randvoorwaarden**
 
 7.1  Wat hoort niet bij de oplevering?
 Voor de oplevering moeten we het ontwerp bouwen en mogen we ook wat kleine aanpassingen doen, maar het moet in het algemeen overeenkomen met het originele ontwerp.
@@ -95,7 +95,7 @@ Er zijn geen specifieke eisen, we moeten het ontwerp na kunnen bouwen dat aan on
 7.6  Zijn er obstakels denkbaar die extern liggen?
 Nee, er zijn geen externe obstakels.
 
-**Gebruikers van het eindresultaat
+**Gebruikers van het eindresultaat**
 
 8.1  Wie is de doelgroep?
 De Voorhoede houdt een campagne om te vieren dat ze 10 jaar bestaan, dus de doelgroep is iedereen die geïnteresseerd is in het verhaal van de Voorhoede.
@@ -112,7 +112,7 @@ De duidelijke kleuren van de knoppen en het formulier.
 8.5  Hoe denken zij over het gebruik van het product of dienst?
 Het is een simpel ontwerp waar je alle informatie over de Voorhoede duidelijk kan lezen en zien.
 
-**Relatie met andere projecten
+**Relatie met andere projecten**
 
 9.1  Is het onderdeel van een groter systeem of website?
 De Voorhoede is geen onderdeel van een groter systeem maar ze werken wel samen met grote bedrijven.
