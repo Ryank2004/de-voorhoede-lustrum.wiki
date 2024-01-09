@@ -2,6 +2,7 @@
 
 Welkom op de repository van mijn opdracht voor de opdrachtgever De Voorhoede.
 Dit is een bedrijf dat draait om webtechnologie. Ze bestaan al 11 jaar en hebben gewerkt aan grote projecten. Zowel apps als websites, bijvoorbeeld Pathe Thuis. 
+
 De opdracht die ik voor hun ga uitvoeren is het maken van een scroll pagina die gaat over hun 10 jarig bestaan. Een soort eerbetoon. Ik heb al een Figma design ontvangen.
 
 
