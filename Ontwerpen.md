@@ -14,6 +14,7 @@ Ik maak zelf een design voor 800px tot 1280px.<br>
 
 ## Breakdown schets
 <br>
+
 **Design voor 800px tot 1280px** <br>
 
 ![IMG_0312](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/assets/25478764/27aa180a-e622-4f01-9fec-589b043594d9)
