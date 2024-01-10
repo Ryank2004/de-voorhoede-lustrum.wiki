@@ -16,11 +16,11 @@ Ik maak zelf een design voor 800px tot 1280px.<br>
 <br>
 **Design voor 800px tot 1280px** <br>
 
-![IMG_0312](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/assets/25478764/27aa180a-e622-4f01-9fe
+![IMG_0312](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/assets/25478764/27aa180a-e622-4f01-9fec-589b043594d9)
+
 <br>
 
 **Design voor mobiel van 480px** <br>
 
 ![IMG_0313](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/assets/25478764/bd0822ba-7675-45ca-8590-b024d54f972b)
-c-589b043594d9)
 
