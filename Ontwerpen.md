@@ -25,3 +25,24 @@ Ik maak zelf een design voor 800px tot 1280px.<br>
 
 ![IMG_0313](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/assets/25478764/bd0822ba-7675-45ca-8590-b024d54f972b)
 
+
+<br>
+
+## Interactie ontwerpen
+
+Voor deze pagina ga ik een button maken die je weer terug brengt naar boven als je naar beneden hebt gescrolled. Ik begin met een Wireflow maken en daarna een breakdown schets van de button.
+
+**Wireflow** <br>
+![IMG_0319](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/assets/25478764/8fa6d501-4a9c-451d-b12c-a6f992f976cf)
+<br>
+
+In de Wireflow zie je 2 verschillende states. Bij de zero state zie je geen button. Je bent al bovenaan de pagina dus een knop die je weer bovenaan zal brengen heeft dan weinig nut. Wanneer je minimaal 1 scherm naar beneden hebt gescrolled zie je state 2. De user krijgt feedforward, omdat de button een pijl omhoog laat zien. Hierdoor weet de user wat er gaat gebeuren als er op geklikt word. De feedback zal dan zijn dat de pagina weer smooth omhoog scrolt. De user weet gelijk waar hij zich bevindt.
+<br>
+
+**Breakdown schets** <br>
+
+Dit is een voorbeeld van de code die ik ga gebruiken om de fade-in en de functie van de button te maken. 
+<br> 
+
+![IMG_0320](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/assets/25478764/bd31b458-ccb4-474c-8864-91d2ae4593e6)
+
