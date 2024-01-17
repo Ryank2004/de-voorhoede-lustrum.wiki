@@ -70,4 +70,36 @@ p {
     margin-top: 1rem;
 } ```
 
+**CSS Nesting**
+<br>
+Ik maak gebruik van CSS nesting. Nesting in CSS verwijst naar het binnen elkaar plaatsen van CSS-selectors, op een manier die de HTML-structuur nabootst. Ik vind dit netter en zo kan je elke section mooi dichtklappen voor overzicht.
 
+```css 
+.introCard {
+    max-width: 27.625rem;
+    overflow: hidden;
+    margin: auto;
+
+
+    & .introCardImageContainer {
+        position: relative;
+        width: 100%;
+    }
+
+    & .introCardImage {
+        width: 100%;
+        display: block;
+        height: auto;
+    }
+
+    & .introCardTitle {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        background: white;
+        color: var(--primaryTextBtnColor);
+        padding-left: 1.63rem;
+        padding-top: 0.94rem;
+        padding-right: 0.81rem;
+        padding-bottom: 0.44rem;
+}```
