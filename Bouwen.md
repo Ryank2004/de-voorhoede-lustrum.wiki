@@ -1,4 +1,71 @@
 ## Mobile First
 
+**Aanpak** <br>
+
 Deze sprint moeten we mobile first beginnen. Ik deed dit al bij mijn voorgaande projecten.<br>
-Van De Voorhoede hebben we 2 design gekregen. Een voor mobiel en een voor desktop. Declan had mij het advies gegeven om het design op te delen in sections en per section aan de slag te gaan. Hij zei ook dat als hij dit zou doen, dan met het moeilijkste zou beginnen.
+Van De Voorhoede hebben we 2 design gekregen. Een voor mobiel en een voor desktop. Declan had mij het advies gegeven om het design op te delen in sections en per section aan de slag te gaan. Hij zei ook dat als hij dit zou doen, dan met het moeilijkste zou beginnen. Dit heb ik niet gedaan. Ik begon met de eerste section van de 9. Het design wat ik heb gekregen is 480 pixels breed. Ik wil alleen dat mijn website fluid is als het kleiner of groter word geschaald.
+<br>
+
+**Bouwen**
+
+```css
+
+* {
+  margin: 0;
+  padding: 0;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+:root {
+    --backgroundColor:#FFFECA;
+    --primaryTextBtnColor:#0000FF;
+    --yellowTextBackground:#FFE400;
+    --lightTextBackground:rgba(255, 255, 255, 1);
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: var(--backgroundColor);
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 2.4375rem;
+    line-height: 2.75rem;
+    font-style: normal;
+    padding-top: 0.62rem;
+    color: var(--primaryTextBtnColor);
+}
+
+h2 {
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.8125rem;
+}
+p {
+    font-size: 1.125rem;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 1.5625rem;
+}
+
+.button {
+    border: none;
+    border-radius: 0.3125rem;
+    background: var(--html-blue, #00F);
+    color: white;
+    text-decoration: none;
+    padding: 0.425rem .8rem;
+    justify-content: center;
+    align-items: center;
+    gap: 0.625rem;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 1.25rem;
+    margin-bottom: 1.5rem;
+    margin-top: 1rem;
+} ```
+
+
