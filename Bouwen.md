@@ -68,7 +68,9 @@ p {
     line-height: 1.25rem;
     margin-bottom: 1.5rem;
     margin-top: 1rem;
-} ```
+} 
+
+```
 
 **CSS Nesting**
 <br>
@@ -102,4 +104,6 @@ Ik maak gebruik van CSS nesting. Nesting in CSS verwijst naar het binnen elkaar 
         padding-top: 0.94rem;
         padding-right: 0.81rem;
         padding-bottom: 0.44rem;
-}```
+}
+
+```
