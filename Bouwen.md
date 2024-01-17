@@ -6,7 +6,9 @@ Deze sprint moeten we mobile first beginnen. Ik deed dit al bij mijn voorgaande 
 Van De Voorhoede hebben we 2 design gekregen. Een voor mobiel en een voor desktop. Declan had mij het advies gegeven om het design op te delen in sections en per section aan de slag te gaan. Hij zei ook dat als hij dit zou doen, dan met het moeilijkste zou beginnen. Dit heb ik niet gedaan. Ik begon met de eerste section van de 9. Het design wat ik heb gekregen is 480 pixels breed. Ik wil alleen dat mijn website fluid is als het kleiner of groter word geschaald.
 <br>
 
-**Bouwen**
+**Bouwen** <br>
+
+Ik begon met het schrijven van custom properties. Dit zorgt voor een DRY code. Het werkt ook sneller en ik hoef mezelf minder te herhalen. Zo weet ik ook dat alle headings dezelfde grootte hebben. Dit geldt ook voor de kleuren.
 
 ```css
 
