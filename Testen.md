@@ -26,4 +26,12 @@ Hij heeft er niks op aan te merken. Hij vind de animatie perfect aanvoelen. Hij 
 
 **Test met tweedejaars**
 
-1. Ze vond het scenario's een stappenplan, deze hebben we samen aangepast. Eerst was scenario één: "Je volgt De Voorhoede op social media en bent beland op hun lustrum pagina. Je scrolled naar beneden en kan alles duidelijk lezen". Nadat we
+1. Ze vond het scenario's een stappenplan, deze hebben we samen aangepast. Eerst was scenario één: "Je volgt De Voorhoede op social media en bent beland op hun lustrum pagina. Je scrolled naar beneden en kan alles duidelijk lezen". Met de nieuwe scenario ging ze aan de slag. Ze kon gemakkelijk de tijdlijn vinden. Geen opmerkingen.
+
+2. Ze vond de knop duidelijk in beeld staan. Werkt goed en laat mooi zien dat je weer naar boven scrolled.
+
+**Test met Tom**
+
+1. Hij vond de site erg "clean". Hij kan makkelijk navigeren naar de tijdlijn. Zijn enige opmerking is dat de eerste section misschien een animatie mag hebben bij het openen van de website. Zo weet je dat je naar beneden kan scrollen.
+
+2. Hij vond de knop erg duidelijk en handig. Niks op aan te merken.
