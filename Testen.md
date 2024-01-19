@@ -12,3 +12,14 @@
 1. Je volgt De Voorhoede op social media en bent beland op hun lustrum pagina. Je bent benieuwd wat er allemaal staat en scrolled naar beneden om alles te lezen.
 
 2. Nu ben je naar beneden gescrolled en wil je weer snel helemaal bovenaan de pagina komen.
+
+
+**Test met Jasper**
+
+1. Hij scrolled naar beneden en vind alles duidelijk.
+
+2. Toen hij helemaal beneden zat, klikte hij op de knop en kwam weer bovenaan de pagina.
+
+Conclusie:
+
+Hij heeft er niks op aan te merken. Hij vind de animatie perfect aanvoelen. Hij zou het zelf ook zo doen. 
