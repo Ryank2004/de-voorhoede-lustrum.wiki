@@ -9,7 +9,7 @@
 
 **Scenario's**
 
-1. Je volgt De Voorhoede op social media en bent beland op hun lustrum pagina. Je bent benieuwd wat er allemaal staat en scrolled naar beneden om alles te lezen.
+1. Je volgt De Voorhoede op social media en bent beland op hun lustrum pagina. Je wilt hun tijdlijn van de afgelopen 10 jaar bekijken.
 
 2. Nu ben je naar beneden gescrolled en wil je weer snel helemaal bovenaan de pagina komen.
 
