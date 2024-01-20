@@ -107,3 +107,41 @@ Ik maak gebruik van CSS nesting. Nesting in CSS verwijst naar het binnen elkaar 
 }
 
 ```
+
+
+## Interactie mobiel
+
+**Back to top**
+
+In het design wat ik heb gekregen van De Voorhoede kan je zien dat de mobiele layout een stuk langer is dan de desktop. Daarom ga ik een "back to top" button bouwen. Dit is een knop voor op lange pagina's waarmee je weer helemaal bovenaan de pagina komt. Ik wil dat deze knop ook weer smooth omhoog gaat, alsof je snel terug scrolled. Je kan mijn Wireflow bij mijn "Ontwerpen" pagina vinden. Hier zie je hoe de interactie precies zal plaatsvinden.
+
+**Bouwen van de interactie**
+
+Het bouwen verliep erg soepel. Ik moest alleen even wat dingen opzoeken over scroll functies. Ik begreep het vrij snel en ging er mee aan de slag.
+
+```
+
+var backToTop = document.querySelector(".backToTop");
+
+ function checkHeight() {
+    if(window.innerWidth <= 720) {
+      if(window.scrollY > 1000) {
+        backToTop.style.display = "flex";
+      } else {
+        backToTop.style.display = "none";
+      }
+    } else {
+      backToTop.style.display = "none";
+    }
+  }
+  
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+  
+  window.addEventListener("resize", checkHeight);
+
+```
