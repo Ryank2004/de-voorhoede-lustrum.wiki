@@ -119,7 +119,7 @@ In het design wat ik heb gekregen van De Voorhoede kan je zien dat de mobiele la
 
 Het bouwen verliep erg soepel. Ik moest alleen even wat dingen opzoeken over scroll functies. Ik begreep het vrij snel en ging er mee aan de slag.
 
-```
+``` JavaScript
 
 var backToTop = document.querySelector(".backToTop");
 
