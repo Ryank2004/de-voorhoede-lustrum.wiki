@@ -117,7 +117,11 @@ In het design wat ik heb gekregen van De Voorhoede kan je zien dat de mobiele la
 
 **Bouwen van de interactie**
 
-Het bouwen verliep erg soepel. Ik moest alleen even wat dingen opzoeken over scroll functies. Ik begreep het vrij snel en ging er mee aan de slag.
+Het bouwen verliep erg soepel. Ik moest alleen even wat dingen opzoeken over scroll functies. Ik begreep het vrij snel en ging er mee aan de slag. <br>
+
+Het window object staat eigenlijk voor je browser window. Ik gebruik hier eigenlijk 2 keer if en else. Dit doe ik, omdat de button alleen zichtbaar moet zijn voor mobiel. Dat is de eerste if en else. Wanneer de window kleiner is dan 720px speel zich de tweede if else functie af. Is het scherm groter dan 720px? Dan blijft display: none. 
+
+De tweede if else is scrollY functie. Dit houd in dat wanneer je meer dan 1000 pixels naar beneden hebt gescrolled de display op flex gaat. Oftewel de button komt tevoorschijn. Je kan het ook aanpassen dat de button eerder zichtbaar is, maar ik heb bewust voor 1000 gekozen.
 
 ``` JavaScript
 
@@ -141,7 +145,7 @@ var backToTop = document.querySelector(".backToTop");
       behavior: "smooth"
     });
   });
-  
-  window.addEventListener("resize", checkHeight);
 
 ```
+
+Met de Eventlistener click gebruik ik weer het window object en zeg met scrollTo waar de window heen moet scrollen. Ik zeg top: 0, want dat betekend dat hij weer helemaal omhoog gaat. Met behavior: smooth zorg je voor een soort scroll animatie. Dit ziet er beter uit dan dat je er weer in een keer bent.
