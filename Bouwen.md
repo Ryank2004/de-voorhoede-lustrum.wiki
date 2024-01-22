@@ -149,3 +149,8 @@ var backToTop = document.querySelector(".backToTop");
 ```
 
 Met de Eventlistener click gebruik ik weer het window object en zeg met scrollTo waar de window heen moet scrollen. Ik zeg top: 0, want dat betekend dat hij weer helemaal omhoog gaat. Met behavior: smooth zorg je voor een soort scroll animatie. Dit ziet er beter uit dan dat je er weer in een keer bent.
+
+
+## Bouwen Tablet layout
+
+
