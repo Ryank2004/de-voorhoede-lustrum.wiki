@@ -153,4 +153,17 @@ Met de Eventlistener click gebruik ik weer het window object en zeg met scrollTo
 
 ## Bouwen Tablet layout
 
+Om te beginnen met het bouwen van de tablet variant kies ik een breakpoint uit van mijn website. De mobiele versie is fluid, maar op een gegeven moment is het niet meer mooi. Dat is mijn breakpoint. Ik moet daarmee een media query schrijven. Alles wat ik hierin codeer overschrijft de eerder gecodeerde code. Dit geld natuurlijk alleen als de schermgrootte dan ook groter is dan het breakpoint. 
+
+```css 
+
+@media screen and (min-width: 720px) {
+
+
+    .button {
+        border-radius: 0.5rem;
+        padding: 0.550rem 1rem;
+        font-size: 1.1rem;
+    }
+```
 
