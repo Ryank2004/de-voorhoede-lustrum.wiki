@@ -167,3 +167,5 @@ Om te beginnen met het bouwen van de tablet variant kies ik een breakpoint uit v
     }
 ```
 
+Op deze manier ben ik elke section weer langsgegaan. Ik vond het soms wel lastig hoe ik mijn eerder geschreven code moest aanpassen om te voldoen aan mijn nieuwe design. Ik heb namelijk bij mobiel heel veel precieze margins en padding gebruikt. Nu moet ik dat ook meenemen in mijn nieuwe code. Ik had achteraf beter moeten vooruit denken aan mijn andere designs.
+
