@@ -10,7 +10,7 @@ De opdracht die ik voor hun ga uitvoeren is het maken van een scroll pagina die 
 
 ## 🏠 Home
 
-> [📦 Inhoud](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Inhoud)
+> [📦 Inhoud](https://github.com/Ryank2004/de-voorhoede-lustrum/wiki/Inhoud)
 
 ## 🌱 Development Lifecycle
 
